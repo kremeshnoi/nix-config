@@ -37,4 +37,6 @@ in
   };
 
   xdg.configFile."helix".source = "${shared}/helix";
+  home.file.".local/bin/prettier-local".source = "${shared}/helix/prettier-local";
+  home.file.".local/bin/helix-copy-path".source = "${shared}/helix/helix-copy-path";
 }
