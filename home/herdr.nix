@@ -2,10 +2,12 @@
 
 let
   herdr = "/run/current-system/sw/bin/herdr";
+  helixSessions = pkgs.callPackage ../pkgs/herdr-helix-sessions.nix { inherit shared; };
 
   plugins = [
     { id = "kremeshnoi.workspace-tabs"; root = "${shared}/herdr/workspace-tabs"; }
     { id = "kremeshnoi.space-colors"; root = "${shared}/herdr/space-colors"; }
+    { id = "kremeshnoi.helix-sessions"; root = "${helixSessions}/share/herdr-helix-sessions"; }
   ];
 
   registerPlugin = plugin: ''
